@@ -11,9 +11,9 @@ html {
   background-image: url("../../img/christmas-2026/wallpaper.jpg");
 }
 html.animated-background {
-  animation: animatedBackground 12s linear infinite normal;
+  animation: animatedBackground 72s linear infinite normal;
 }
-@keyframes animatedBackground { to { background-position: 0 240px; } }
+@keyframes animatedBackground { to { background-position: 0 1440px; } }
 
 body {
   margin: 0;
