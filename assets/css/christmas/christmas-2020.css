@@ -8,6 +8,8 @@
 html {
   background-color: red;
   background-image: url("../../img/patternChristmas3.jpg");
+}
+html.animated-background {
   animation: animatedBackground 30s linear infinite normal;
 }
 @keyframes animatedBackground { to { background-position: 0 300px; } }
@@ -78,6 +80,14 @@ section {
 section.center {
   text-align: center;
 }
+section.center-wrapper {
+  max-width: 1000px;
+  margin: 30px auto;
+  background-color: transparent;
+  border: none;
+  box-shadow: none;
+  text-align: center;
+}
 
 article {
   display: flex;
@@ -96,6 +106,21 @@ article:hover {
 }
 article.playing, article.playing:hover {
   background-color: rgba(2, 115, 2, 0.5);
+}
+
+button {
+  min-width: 25%;
+  padding: 5px 20px;
+  font-family: inherit;
+  font-size: 200%;
+  color: inherit;
+  background-color: rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--light-silver-color);
+  border-radius: 10px;
+  box-shadow: 0 0 20px var(--gold-color);
+}
+button:hover {
+  background-color: rgba(255, 255, 255, 0.95);
 }
 
 @media (max-width: 767px) {
